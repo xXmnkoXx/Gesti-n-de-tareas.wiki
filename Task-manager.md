@@ -22,7 +22,7 @@ This application is a task management system designed to help users organize, ma
 ![image](https://github.com/user-attachments/assets/e753045b-449d-4a27-81fd-4b97cd87594c)
 
 
-##General tasks
+## General tasks
 ### In this window, we can see "public-only" tasks from other users. The priority is also represented by colors, and we can filter tasks by their status.
 
 ![image](https://github.com/user-attachments/assets/55fe1aa5-aef4-4eba-98b5-3ecee5fbe2c7)
@@ -34,7 +34,7 @@ This application is a task management system designed to help users organize, ma
 ![image](https://github.com/user-attachments/assets/cf481ab1-25d5-49d5-a3e5-5bd4bcae51d0)
 
 
-##Task creator
+## Task creator
 
 ![image](https://github.com/user-attachments/assets/bdc737ea-2798-4a24-98ad-5b019dd62020)
 
